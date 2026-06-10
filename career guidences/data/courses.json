@@ -1,0 +1,42 @@
+[
+  {
+    "career_name": "Software Engineer",
+    "courses": ["B.Tech Computer Science", "BCA", "Full Stack Web Development", "Cloud Application Development"]
+  },
+  {
+    "career_name": "AI Engineer",
+    "courses": ["B.Tech AI and Data Science", "Machine Learning Specialization", "Deep Learning", "Natural Language Processing"]
+  },
+  {
+    "career_name": "Data Scientist",
+    "courses": ["Data Science Bootcamp", "Statistics for Data Science", "SQL and Analytics", "Data Visualization"]
+  },
+  {
+    "career_name": "Doctor",
+    "courses": ["MBBS", "BDS", "BAMS", "Nursing", "NEET Preparation"]
+  },
+  {
+    "career_name": "Mechanical Engineer",
+    "courses": ["B.Tech Mechanical Engineering", "Diploma in Mechanical Engineering", "AutoCAD", "SolidWorks"]
+  },
+  {
+    "career_name": "Civil Engineer",
+    "courses": ["B.Tech Civil Engineering", "Diploma in Civil Engineering", "Construction Management", "AutoCAD Civil"]
+  },
+  {
+    "career_name": "Cybersecurity Analyst",
+    "courses": ["Cybersecurity Fundamentals", "Ethical Hacking", "Network Security", "CompTIA Security+"]
+  },
+  {
+    "career_name": "Digital Marketer",
+    "courses": ["Digital Marketing Certification", "SEO Fundamentals", "Google Ads", "Social Media Marketing"]
+  },
+  {
+    "career_name": "UI/UX Designer",
+    "courses": ["UI/UX Design Bootcamp", "Figma Masterclass", "Design Thinking", "Human Computer Interaction"]
+  },
+  {
+    "career_name": "Entrepreneur",
+    "courses": ["Entrepreneurship Development", "Business Management", "Startup Finance", "Product Management"]
+  }
+]

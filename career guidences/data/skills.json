@@ -1,0 +1,30 @@
+[
+  {
+    "category": "Programming",
+    "skills": ["Python", "JavaScript", "Java", "Data Structures", "Algorithms", "Git", "APIs"]
+  },
+  {
+    "category": "Artificial Intelligence",
+    "skills": ["Machine Learning", "Deep Learning", "Statistics", "TensorFlow", "PyTorch", "NLP"]
+  },
+  {
+    "category": "Data",
+    "skills": ["SQL", "Pandas", "Excel", "Power BI", "Tableau", "Data Visualization"]
+  },
+  {
+    "category": "Medical",
+    "skills": ["Biology", "Chemistry", "Diagnosis", "Clinical Reasoning", "Empathy", "Communication"]
+  },
+  {
+    "category": "Engineering",
+    "skills": ["Physics", "CAD", "AutoCAD", "SolidWorks", "Surveying", "Project Management"]
+  },
+  {
+    "category": "Cybersecurity",
+    "skills": ["Networking", "Linux", "Ethical Hacking", "Security Tools", "Incident Response", "Risk Assessment"]
+  },
+  {
+    "category": "Business and Creative",
+    "skills": ["Marketing", "SEO", "Copywriting", "Leadership", "Finance", "Figma", "User Research"]
+  }
+]

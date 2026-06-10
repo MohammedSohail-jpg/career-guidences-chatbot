@@ -1,0 +1,82 @@
+[
+  {
+    "career_name": "Software Engineer",
+    "description": "Designs, builds, tests, and maintains software systems for web, mobile, cloud, and enterprise platforms.",
+    "interests": ["programming", "technology", "problem solving", "web development", "apps", "coding"],
+    "required_skills": ["Python", "JavaScript", "Data Structures", "Algorithms", "Git", "Databases", "APIs"],
+    "qualifications": ["10th", "12th", "computer science", "btech", "be", "bca", "mca", "engineering"],
+    "courses": ["B.Tech Computer Science", "BCA", "Full Stack Web Development", "Data Structures and Algorithms"]
+  },
+  {
+    "career_name": "AI Engineer",
+    "description": "Creates intelligent applications using machine learning, deep learning, natural language processing, and automation.",
+    "interests": ["ai", "artificial intelligence", "machine learning", "automation", "research", "math", "technology"],
+    "required_skills": ["Python", "Machine Learning", "Deep Learning", "Statistics", "TensorFlow", "PyTorch", "NLP"],
+    "qualifications": ["12th", "computer science", "btech", "be", "bsc", "mtech", "mca", "mathematics"],
+    "courses": ["Machine Learning Specialization", "Deep Learning", "B.Tech AI and Data Science", "Python for AI"]
+  },
+  {
+    "career_name": "Data Scientist",
+    "description": "Finds insights from data, builds predictive models, and supports better decisions through analytics.",
+    "interests": ["data", "analytics", "statistics", "business intelligence", "research", "math", "problem solving"],
+    "required_skills": ["Python", "SQL", "Statistics", "Machine Learning", "Data Visualization", "Pandas", "Excel"],
+    "qualifications": ["12th", "bsc", "btech", "be", "statistics", "mathematics", "economics", "computer science"],
+    "courses": ["Data Science Bootcamp", "Statistics for Data Science", "SQL and Analytics", "Power BI or Tableau"]
+  },
+  {
+    "career_name": "Doctor",
+    "description": "Diagnoses illnesses, treats patients, and improves community health through medical practice.",
+    "interests": ["biology", "medicine", "healthcare", "helping people", "science", "human body", "research"],
+    "required_skills": ["Biology", "Chemistry", "Diagnosis", "Communication", "Empathy", "Clinical Reasoning", "Discipline"],
+    "qualifications": ["12th science", "biology", "pcb", "mbbs", "medical"],
+    "courses": ["MBBS", "BDS", "BAMS", "Nursing", "NEET Preparation"]
+  },
+  {
+    "career_name": "Mechanical Engineer",
+    "description": "Designs and improves machines, manufacturing systems, vehicles, tools, and mechanical products.",
+    "interests": ["machines", "mechanics", "manufacturing", "automobile", "robotics", "physics", "design"],
+    "required_skills": ["Physics", "CAD", "Thermodynamics", "Manufacturing", "Problem Solving", "Mathematics", "SolidWorks"],
+    "qualifications": ["12th science", "pcm", "mechanical", "btech", "be", "engineering"],
+    "courses": ["B.Tech Mechanical Engineering", "AutoCAD", "SolidWorks", "Manufacturing Processes"]
+  },
+  {
+    "career_name": "Civil Engineer",
+    "description": "Plans, designs, and supervises infrastructure such as buildings, roads, bridges, and water systems.",
+    "interests": ["buildings", "construction", "infrastructure", "architecture", "planning", "environment", "design"],
+    "required_skills": ["Structural Analysis", "AutoCAD", "Surveying", "Project Management", "Mathematics", "Estimation"],
+    "qualifications": ["12th science", "pcm", "civil", "btech", "be", "engineering", "diploma"],
+    "courses": ["B.Tech Civil Engineering", "Diploma in Civil Engineering", "AutoCAD Civil", "Construction Management"]
+  },
+  {
+    "career_name": "Cybersecurity Analyst",
+    "description": "Protects systems, networks, and data by finding vulnerabilities, monitoring threats, and responding to incidents.",
+    "interests": ["security", "hacking", "networks", "privacy", "technology", "problem solving", "investigation"],
+    "required_skills": ["Networking", "Linux", "Python", "Security Tools", "Risk Assessment", "Incident Response", "Ethical Hacking"],
+    "qualifications": ["12th", "computer science", "btech", "be", "bca", "mca", "information technology"],
+    "courses": ["Cybersecurity Fundamentals", "Ethical Hacking", "CompTIA Security+", "Network Security"]
+  },
+  {
+    "career_name": "Digital Marketer",
+    "description": "Uses online channels, analytics, content, and campaigns to grow brands and acquire customers.",
+    "interests": ["marketing", "social media", "content", "business", "sales", "creativity", "analytics"],
+    "required_skills": ["SEO", "Content Marketing", "Google Analytics", "Copywriting", "Social Media Ads", "Email Marketing"],
+    "qualifications": ["10th", "12th", "bba", "bcom", "mba", "mass communication", "any graduate"],
+    "courses": ["Digital Marketing Certification", "SEO Fundamentals", "Google Ads", "Content Strategy"]
+  },
+  {
+    "career_name": "UI/UX Designer",
+    "description": "Designs user-friendly digital products by researching users, planning flows, and creating polished interfaces.",
+    "interests": ["design", "creativity", "apps", "websites", "psychology", "visual design", "user research"],
+    "required_skills": ["Figma", "User Research", "Wireframing", "Prototyping", "Visual Design", "Usability Testing"],
+    "qualifications": ["10th", "12th", "design", "bdes", "bca", "computer science", "any graduate"],
+    "courses": ["UI/UX Design Bootcamp", "Figma Masterclass", "Human Computer Interaction", "Design Thinking"]
+  },
+  {
+    "career_name": "Entrepreneur",
+    "description": "Builds businesses by identifying opportunities, creating products or services, and leading teams.",
+    "interests": ["business", "startup", "leadership", "innovation", "sales", "finance", "problem solving"],
+    "required_skills": ["Leadership", "Marketing", "Finance", "Communication", "Product Strategy", "Negotiation", "Resilience"],
+    "qualifications": ["10th", "12th", "bba", "bcom", "mba", "any graduate", "business"],
+    "courses": ["Entrepreneurship Development", "Business Management", "Startup Finance", "Product Management"]
+  }
+]
